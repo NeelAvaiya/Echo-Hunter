@@ -3,7 +3,6 @@
 [![Echo Hunter](docs/screenshots/cover.jpg)](https://neelavaiya.itch.io/echo-hunter)
 
 **Officially listed on itch.io: [play Echo Hunter](https://neelavaiya.itch.io/echo-hunter)**
-(also at [echo-hunter.netlify.app](https://echo-hunter.netlify.app))
 
 Alien ships are falling. Each one carries an English word. Say it aloud to blast it!
 
@@ -68,11 +67,11 @@ npm run preview   # serve dist/ locally to check it
 ```
 
 `dist/` is plain static files with relative paths, so it can be hosted anywhere that
-serves HTTPS: GitHub Pages, Netlify, Vercel, Cloudflare Pages, S3 + CloudFront, or
+serves HTTPS: GitHub Pages, Vercel, Cloudflare Pages, S3 + CloudFront, or
 any web server. Upload the contents of `dist/`; no server configuration is needed.
 
-Every push to `main` updates Netlify, and `.github/workflows/itch.yml` uploads the same
-build to itch.io. The itch.io step needs a repository secret named `BUTLER_API_KEY`;
+Every push to `main` runs `.github/workflows/itch.yml`, which tests, builds and uploads
+the game to itch.io. The upload step needs a repository secret named `BUTLER_API_KEY`;
 without it, the step is skipped with a warning.
 
 ## Supported browsers
