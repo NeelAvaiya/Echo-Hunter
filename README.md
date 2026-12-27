@@ -1,7 +1,24 @@
 # Echo Hunter
 
-A voice-controlled English pronunciation game for the browser. Alien ships carrying
-English words fly toward your ship; say a word out loud to destroy its alien.
+[![Echo Hunter](docs/screenshots/cover.jpg)](https://neelavaiya.itch.io/echo-hunter)
+
+**Officially listed on itch.io: [play Echo Hunter](https://neelavaiya.itch.io/echo-hunter)**
+(also at [echo-hunter.netlify.app](https://echo-hunter.netlify.app))
+
+Alien ships are falling. Each one carries an English word. Say it aloud to blast it!
+
+Echo Hunter is a free voice game for people who want to speak English more clearly.
+It works best in Chrome with the microphone allowed. The word modes also work by typing.
+
+## Screenshots
+
+| Pronounce | Sentence boss |
+| --- | --- |
+| ![Saying words to destroy aliens](docs/screenshots/gameplay.jpg) | ![Reading a sentence aloud to beat the boss](docs/screenshots/boss.jpg) |
+| **Synonym** | **Interview mission** |
+| ![Synonym mode with letter clues](docs/screenshots/synonym.jpg) | ![An alien captain asking an interview question](docs/screenshots/interview.jpg) |
+
+## Features
 
 - **Pronounce mode**: say the word shown on the alien (homophones such as "write" for "right" count).
 - **Synonym mode**: say a word with the same meaning ("big" → "large"). The shown word does not count.
@@ -53,6 +70,10 @@ npm run preview   # serve dist/ locally to check it
 `dist/` is plain static files with relative paths, so it can be hosted anywhere that
 serves HTTPS: GitHub Pages, Netlify, Vercel, Cloudflare Pages, S3 + CloudFront, or
 any web server. Upload the contents of `dist/`; no server configuration is needed.
+
+Every push to `main` updates Netlify, and `.github/workflows/itch.yml` uploads the same
+build to itch.io. The itch.io step needs a repository secret named `BUTLER_API_KEY`;
+without it, the step is skipped with a warning.
 
 ## Supported browsers
 
